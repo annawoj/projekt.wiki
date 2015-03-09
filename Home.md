@@ -6,3 +6,5 @@ Welcome to the projekt wiki!
 Sieeeema
 
 ELOOOOOOO
+
+Wariatki :)
